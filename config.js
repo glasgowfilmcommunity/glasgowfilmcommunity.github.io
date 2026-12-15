@@ -1,0 +1,16 @@
+/* PUBLIC SETTINGS: Do not put passwords, private member data or API keys here. */
+window.GFC = {
+  whatsapp: "https://chat.whatsapp.com/CkOLK16ZCdL9AJ6GShqbUg", // Public invite link
+  instagram: "https://www.instagram.com/glasgowfilmcommunity/", // Full public Instagram profile URL
+  email: "glasgowfilmcommunity@gmail.com", // Public community email address
+  calendarEmbed: "https://calendar.google.com/calendar/embed?src=glasgowfilmcommunity%40gmail.com&ctz=Europe%2FLondon", // Embed URL only
+  calendarPublic: "https://calendar.google.com/calendar/embed?src=glasgowfilmcommunity%40gmail.com&ctz=Europe%2FLondon", // Public calendar URL
+  admins: [
+    { name: "Admin profile", bio: "Introduction to be added.", favourite: "", photo: "" },
+    { name: "Admin profile", bio: "Introduction to be added.", favourite: "", photo: "" },
+    { name: "Admin profile", bio: "Introduction to be added.", favourite: "", photo: "" }
+  ],
+  gallery: [], // Example: { photo: "assets/meetup.jpg", caption: "Cinema trip", alt: "Describe the photo" }
+  films: [],   // Example: { title: "Film title", note: "A short reflection" }
+  quotes: []   // Example: { quote: "A real member quote", attribution: "Name, with permission" }
+};
