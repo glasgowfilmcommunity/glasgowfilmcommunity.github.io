@@ -5,7 +5,7 @@ window.GFC = {
      Update your links here
      ========================================== */
 
-  whatsapp: "www.google.com",
+  whatsapp: "https://www.google.com/",
 
   instagram: "https://www.instagram.com/glasgowfilmcommunity/",
 
