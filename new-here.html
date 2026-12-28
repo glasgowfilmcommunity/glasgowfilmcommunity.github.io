@@ -18,6 +18,8 @@
 
 <style>
 
+/* PAGE INTRODUCTION */
+
 .page-intro p {
     max-width: 69ch;
 }
@@ -39,31 +41,50 @@ main {
     overflow-wrap: anywhere;
 }
 
-.steps h2,
-.notice h2 {
+/* THREE STEPS */
+
+.steps h2 {
     font-size: clamp(1.65rem, 2.6vw, 2.2rem);
 }
 
-.steps p:last-child,
-.notice p:last-child {
+.steps p:last-child {
     margin-bottom: 0;
 }
 
-/* COMMUNITY GUIDELINES SECTION */
+/* COMMUNITY GUIDELINES */
 
-.notice {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    align-items: center;
-    gap: 2rem;
-    background: #f1e4d5;
-    border-left: 4px solid var(--wine);
-    margin: 32px 0 52px;
-    padding: clamp(20px, 3vw, 40px);
+.housekeeping {
+    max-width: 850px;
+    margin: 65px auto 70px;
 }
 
-.notice p {
-    max-width: 68ch;
+.housekeeping h2 {
+    font-size: clamp(2rem, 3.2vw, 2.8rem);
+    margin-bottom: 20px;
+    color: var(--wine);
+}
+
+.housekeeping p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.housekeeping p:last-child {
+    margin-bottom: 0;
+}
+
+.housekeeping a {
+    color: var(--wine);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+    transition: opacity .2s;
+}
+
+.housekeeping a:hover {
+    opacity: .7;
 }
 
 /* FREQUENTLY ASKED QUESTIONS */
@@ -117,18 +138,12 @@ main {
     scroll-margin-top: 20px;
 }
 
-/* MOBILE */
+/* TABLET */
 
 @media (max-width: 850px) {
 
-    .steps,
-    .notice {
+    .steps {
         grid-template-columns: 1fr;
-    }
-
-    .notice {
-        gap: 18px;
-        justify-items: start;
     }
 
     .steps article span {
@@ -140,6 +155,25 @@ main {
 
     .steps p {
         clear: both;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .housekeeping {
+        margin: 45px auto 50px;
+    }
+
+    .housekeeping h2 {
+        margin-bottom: 16px;
+    }
+
+    .housekeeping p {
+        font-size: 1rem;
+        line-height: 1.7;
     }
 
 }
@@ -160,7 +194,12 @@ main {
 
         <a class="brand" href="index.html">
 
-            <img src="assets/logo.jpg" alt="" width="64" height="64">
+            <img
+                src="assets/logo.jpg"
+                alt=""
+                width="64"
+                height="64"
+            >
 
             <span>
                 GLASGOW <i>Film</i><br>
@@ -181,10 +220,19 @@ main {
         <nav id="navigation" aria-label="Main navigation">
 
             <a href="index.html">Home</a>
+
             <a href="events.html">What’s on</a>
-            <a href="new-here.html" aria-current="page">New here?</a>
+
+            <a href="new-here.html" aria-current="page">
+                New here?
+            </a>
+
             <a href="community.html">Community life</a>
-            <a href="community-guidelines.html">Community Guidelines</a>
+
+            <a href="community-guidelines.html">
+                Community Guidelines
+            </a>
+
             <a href="contact.html">Get in touch</a>
 
         </nav>
@@ -238,11 +286,27 @@ main {
 
             <p>
                 Find us on
-                <a href="https://chat.whatsapp.com/BKV1quf8JxK3i4tdHghnkh" target="_blank" rel="noopener noreferrer">WhatsApp</a>,
-                <a href="https://www.instagram.com/glasgowfilmcommunity/" target="_blank" rel="noopener noreferrer">Instagram</a>,
-                <a href="https://www.meetup.com/glasgow-film-community/" target="_blank" rel="noopener noreferrer">Meetup</a>
+                <a
+                    href="https://chat.whatsapp.com/BKV1quf8JxK3i4tdHghnkh"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >WhatsApp</a>,
+                <a
+                    href="https://www.instagram.com/glasgowfilmcommunity/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >Instagram</a>,
+                <a
+                    href="https://www.meetup.com/glasgow-film-community/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >Meetup</a>
                 or
-                <a href="https://discord.gg/J5Z9UUFMFy" target="_blank" rel="noopener noreferrer">Discord</a>.
+                <a
+                    href="https://discord.gg/J5Z9UUFMFy"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >Discord</a>.
                 Have a look around, see what’s happening and
                 say hello whenever you feel comfortable.
             </p>
@@ -282,39 +346,22 @@ main {
 
     <!-- COMMUNITY GUIDELINES -->
 
-    <section class="notice">
+    <section class="housekeeping">
 
-        <div>
+        <h2>A little housekeeping.</h2>
 
-            <h2>A little housekeeping.</h2>
+        <p>
+            We want Glasgow Film Community to be somewhere
+            everyone feels welcome, comfortable and included.
+        </p>
 
-            <p>
-                We want Glasgow Film Community to be a welcoming,
-                friendly and inclusive space where everyone
-                feels comfortable being themselves.
-            </p>
-
-            <p>
-                If you’re new to the community, we’d encourage
-                you to take a few minutes to read through our
-                Community Guidelines. They’ll give you a little
-                insight into how we do things, what you can
-                expect from us and what we ask of one another.
-            </p>
-
-            <p>
-                Still curious about something? We’ve answered
-                some <a href="#faq">frequently asked questions below</a>.
-            </p>
-
-        </div>
-
-        <a
-            class="button dark"
-            href="community-guidelines.html"
-        >
-            Read our Community Guidelines →
-        </a>
+        <p>
+            Before joining us, we’d encourage you to take a
+            few minutes to read our
+            <a href="community-guidelines.html">Community Guidelines</a>.
+            They’ll give you an idea of what you can expect
+            from us and what we ask of one another.
+        </p>
 
     </section>
 
@@ -378,7 +425,11 @@ main {
 
             <p>
                 If you’re ever unsure, reach out to us on
-                <a href="https://chat.whatsapp.com/BKV1quf8JxK3i4tdHghnkh" target="_blank" rel="noopener noreferrer">WhatsApp</a>,
+                <a
+                    href="https://chat.whatsapp.com/BKV1quf8JxK3i4tdHghnkh"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >WhatsApp</a>,
                 where you can contact one of our community
                 admins directly. We’ll happily help you find us!
             </p>
