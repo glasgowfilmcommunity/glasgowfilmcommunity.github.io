@@ -38,3 +38,91 @@
   let embed;try{const u=new URL(cfg.calendarEmbed);if(u.protocol==='https:'&&u.hostname==='calendar.google.com'&&u.pathname==='/calendar/embed')embed=u;}catch{}
   if(embed)all('[data-calendar]').forEach(box=>{const wrapper=el('div',null,'calendar-load');wrapper.append(el('p','Load the public Google Calendar to see community events. Google will receive your connection details.'));const b=el('button','Load calendar','button dark');b.type='button';wrapper.append(b);box.replaceChildren(wrapper);b.addEventListener('click',()=>{const u=new URL(embed);u.searchParams.set('mode',box.dataset.mode||'AGENDA');u.searchParams.set('ctz','Europe/London');const frame=el('iframe');frame.title='Glasgow Film Community public events calendar';frame.src=u.href;frame.height=box.dataset.mode==='MONTH'?'600':'380';box.replaceChildren(frame);});});
 })();
+
+/* ==========================================
+   GLASGOW FILM COMMUNITY
+   CENTRALISED SOCIAL MEDIA LINKS
+
+   All social media links are managed
+   through config.js
+   ========================================== */
+
+;(() => {
+
+    const cfg = window.GFC || {};
+
+    const links = [
+
+        // WHATSAPP
+
+        [
+            'a[href^="https://chat.whatsapp.com/"]',
+            cfg.whatsapp
+        ],
+
+        // DISCORD
+
+        [
+            'a[href^="https://discord.gg/"], a[href^="https://discord.com/invite/"]',
+            cfg.discord
+        ],
+
+        // INSTAGRAM
+
+        [
+            'a[href^="https://www.instagram.com/glasgowfilmcommunity/"]',
+            cfg.instagram
+        ],
+
+        // MEETUP
+
+        [
+            'a[href^="https://www.meetup.com/glasgow-film-community/"]',
+            cfg.meetup
+        ]
+
+    ];
+
+    // Update social media links across the page.
+
+    for (const [selector, destination] of links) {
+
+        if (!destination?.startsWith("https://")) {
+            continue;
+        }
+
+        document.querySelectorAll(selector).forEach(link => {
+
+            link.href = destination;
+
+        });
+
+    }
+
+    // Update community email addresses.
+
+    const oldEmail = "glasgowfilmcommunity@gmail.com";
+
+    if (!cfg.email) return;
+
+    document.querySelectorAll('a[href^="mailto:"]').forEach(link => {
+
+        const url = new URL(link.href);
+
+        if (url.pathname !== oldEmail) return;
+
+        // Preserve existing email subject lines.
+
+        link.href = "mailto:" + cfg.email + url.search;
+
+        // Update visible email addresses.
+
+        if (link.textContent.trim() === oldEmail) {
+
+            link.textContent = cfg.email;
+
+        }
+
+    });
+
+})();
