@@ -1,47 +1,714 @@
 <!doctype html>
 <html lang="en-GB">
+
 <head>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Glasgow Film Community: films, conversation and connection in Glasgow.">
+<meta name="description" content="Find your first Glasgow Film Community event, meet other film fans and discover how to get involved.">
 <meta name="theme-color" content="#530808">
+
 <title>New here? | Glasgow Film Community</title>
+
 <link rel="icon" href="assets/logo.jpg">
 <link rel="stylesheet" href="styles.css">
+
 <script defer src="config.js"></script>
 <script defer src="script.js"></script>
+
+<style>
+
+.page-intro p {
+    max-width: 69ch;
+}
+
+.page-intro p + p,
+.welcome p {
+    margin-top: 1em;
+}
+
+.page-intro em {
+    color: #f2d9c7;
+}
+
+main a:not(.button) {
+    text-underline-offset: 3px;
+}
+
+main {
+    overflow-wrap: anywhere;
+}
+
+.steps h2,
+.notice h2 {
+    font-size: clamp(1.65rem, 2.6vw, 2.2rem);
+}
+
+.steps p:last-child,
+.notice p:last-child {
+    margin-bottom: 0;
+}
+
+/* COMMUNITY GUIDELINES SECTION */
+
+.notice {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 2rem;
+    background: #f1e4d5;
+    border-left: 4px solid var(--wine);
+    margin: 32px 0 52px;
+    padding: clamp(20px, 3vw, 40px);
+}
+
+.notice p {
+    max-width: 68ch;
+}
+
+/* FREQUENTLY ASKED QUESTIONS */
+
+.faq {
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq summary {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    align-items: center;
+}
+
+.faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq summary::after {
+    content: "+";
+    font: 1.6rem Georgia, serif;
+}
+
+.faq details[open] summary::after {
+    content: "−";
+}
+
+.faq details[open] summary {
+    font-size: 1.08rem;
+}
+
+.faq p {
+    max-width: 72ch;
+}
+
+/* CLOSING SECTION */
+
+.welcome {
+    padding: 52px 0;
+    border-bottom: 1px solid #ffffff33;
+}
+
+.welcome .container {
+    max-width: 850px;
+}
+
+[id] {
+    scroll-margin-top: 20px;
+}
+
+/* MOBILE */
+
+@media (max-width: 850px) {
+
+    .steps,
+    .notice {
+        grid-template-columns: 1fr;
+    }
+
+    .notice {
+        gap: 18px;
+        justify-items: start;
+    }
+
+    .steps article span {
+        float: left;
+        margin: 0 14px 0 0;
+        font-size: 1.6rem;
+        line-height: 1.08;
+    }
+
+    .steps p {
+        clear: both;
+    }
+
+}
+
+</style>
+
 </head>
+
 <body>
+
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="nav-wrap"><a class="brand" href="index.html"><img src="assets/logo.jpg" alt="" width="64" height="64"><span>GLASGOW <i>Film</i><br>COMMUNITY</span></a><button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
-<nav id="navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="events.html">What’s on</a><a href="new-here.html" aria-current="page">New here?</a><a href="admins.html">Meet the admins</a><a href="community.html">Community life</a><a href="contact.html">Get in touch</a>
-</nav></div>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="nav-wrap">
+
+        <a class="brand" href="index.html">
+
+            <img
+                src="assets/logo.jpg"
+                alt=""
+                width="64"
+                height="64"
+            >
+
+            <span>
+                GLASGOW <i>Film</i><br>
+                COMMUNITY
+            </span>
+
+        </a>
+
+        <button
+            class="menu"
+            type="button"
+            aria-expanded="false"
+            aria-controls="navigation"
+        >
+            Menu <span aria-hidden="true">☰</span>
+        </button>
+
+        <nav id="navigation" aria-label="Main navigation">
+
+            <a href="index.html">Home</a>
+            <a href="events.html">What’s on</a>
+            <a href="new-here.html" aria-current="page">New here?</a>
+            <a href="community.html">Community life</a>
+            <a href="contact.html">Get in touch</a>
+
+        </nav>
+
+    </div>
+
 </header>
 
 <main id="main">
-<section class="page-intro"><div class="container"><h1>Come as you are.</h1><p>You don’t need to be a film expert or know anyone beforehand. We’d love to see you.</p></div>
+
+<!-- INTRODUCTION -->
+
+<section class="page-intro">
+
+    <div class="container">
+
+        <h1>
+            Come for the films.<br>
+            <em>Stay for the people.</em>
+        </h1>
+
+        <p>
+            Whether you’re new to Glasgow, looking to make
+            friends, hoping to discover something different
+            or simply fancy some company at the cinema,
+            we’d love to have you along.
+        </p>
+
+        <p>
+            Glasgow Film Community is about bringing people
+            together through a shared love of film and creating
+            opportunities for friendships, conversations and
+            new experiences along the way.
+        </p>
+
+    </div>
+
 </section>
-<section class="section"><div class="container"><div class="steps">
-<article><span>01</span><h3>Say hello.</h3><p>Join the WhatsApp group and introduce yourself whenever you feel comfortable.</p>
-</article>
-<article><span>02</span><h3>Pick an event.</h3><p>Find a screening or social that interests you on our calendar.</p>
-</article>
-<article><span>03</span><h3>Come along.</h3><p>Check the meeting arrangements and enjoy a film with the community.</p>
-</article></div><h2 class="spaced">A few questions</h2><div class="faq">
-<details><summary>Can I come along on my own?</summary><p>Yes. You’re welcome to join us on your own.</p>
-</details>
-<details><summary>Do I need to know a lot about films?</summary><p>No. A shared enjoyment of cinema is all you need.</p>
-</details>
-<details><summary>How do I find everyone?</summary><p>Check the event details or ask an admin in WhatsApp before attending.</p>
-</details>
-<details><summary>How much does it cost?</summary><p>Check individual event details for cinema tickets and any other costs.</p>
-</details>
-<details><summary>Do I have to attend regularly?</summary><p>Come along when it suits you. There’s no pressure to attend every event.</p>
-</details></div><div class="actions"><a class="button dark" href="events.html">Find an event →</a><a class="button outline" data-link="whatsapp" href="contact.html">Say hello ↗</a></div></div>
+
+<div class="section container">
+
+    <!-- THREE STEPS -->
+
+    <section class="steps" aria-label="Getting involved">
+
+        <article>
+
+            <span aria-hidden="true">01</span>
+
+            <h2>Connect with us.</h2>
+
+            <p>
+                Find us on
+                <a href="https://chat.whatsapp.com/BKV1quf8JxK3i4tdHghnkh">WhatsApp</a>,
+                <a href="https://www.instagram.com/glasgowfilmcommunity/">Instagram</a>,
+                <a href="https://www.meetup.com/glasgow-film-community/">Meetup</a>
+                or
+                <a href="https://discord.gg/J5Z9UUFMFy">Discord</a>.
+                Have a look around, see what’s happening and
+                say hello whenever you feel comfortable.
+            </p>
+
+        </article>
+
+        <article>
+
+            <span aria-hidden="true">02</span>
+
+            <h2>Pick an event.</h2>
+
+            <p>
+                From cinema trips and film discussions to karaoke
+                and other social gatherings, have a look at
+                <a href="events.html">our calendar</a>
+                and pick something that takes your fancy.
+            </p>
+
+        </article>
+
+        <article>
+
+            <span aria-hidden="true">03</span>
+
+            <h2>Come along.</h2>
+
+            <p>
+                Let us know you’re coming, bring yourself or
+                a friend, and enjoy some time with lovely,
+                like-minded folk. We’ll take it from there!
+            </p>
+
+        </article>
+
+    </section>
+
+    <!-- COMMUNITY GUIDELINES -->
+
+    <section class="notice">
+
+        <div>
+
+            <h2>A little housekeeping.</h2>
+
+            <p>
+                We want Glasgow Film Community to be a welcoming,
+                friendly and inclusive space where everyone
+                feels comfortable being themselves.
+            </p>
+
+            <p>
+                If you’re new to the community, we’d encourage
+                you to take a few minutes to read through our
+                Community Guidelines. They’ll give you a little
+                insight into how we do things, what you can
+                expect from us and what we ask of one another.
+            </p>
+
+            <p>
+                Still curious about something? We’ve answered
+                some <a href="#faq">frequently asked questions below</a>.
+            </p>
+
+        </div>
+
+        <a
+            class="button dark"
+            href="community-guidelines.html"
+        >
+            Read our Community Guidelines →
+        </a>
+
+    </section>
+
+    <!-- FREQUENTLY ASKED QUESTIONS -->
+
+    <section class="faq" id="faq">
+
+        <h2>Frequently asked questions</h2>
+
+        <!-- FAQ 1 -->
+
+        <details>
+
+            <summary>Can I come along on my own?</summary>
+
+            <p>
+                Absolutely! You’re more than welcome to come
+                along on your own, or bring a friend if you’d
+                feel more comfortable doing so.
+            </p>
+
+            <p>
+                Just let us know you’re coming so we can look
+                out for you, say hello and introduce you to
+                everyone!
+            </p>
+
+        </details>
+
+        <!-- FAQ 2 -->
+
+        <details>
+
+            <summary>Do I need to know a lot about films?</summary>
+
+            <p>
+                Not at all! While we do have some veteran
+                cinephiles in our community, most of us are
+                just really happy to meet up with lovely,
+                like-minded people, chat about films, life and
+                everything in between, and make new friends.
+            </p>
+
+            <p>
+                There’s no film trivia test at the door.
+                We promise.
+            </p>
+
+        </details>
+
+        <!-- FAQ 3 -->
+
+        <details>
+
+            <summary>How do I find everyone?</summary>
+
+            <p>
+                You’ll find event details and meeting arrangements
+                across our different platforms.
+            </p>
+
+            <p>
+                If you’re ever unsure, reach out to us on
+                <a href="https://chat.whatsapp.com/BKV1quf8JxK3i4tdHghnkh">WhatsApp</a>,
+                where you can contact one of our community
+                admins directly. We’ll happily help you find us!
+            </p>
+
+        </details>
+
+        <!-- FAQ 4 -->
+
+        <details>
+
+            <summary>How much does it cost?</summary>
+
+            <p>
+                Glasgow Film Community is free to join, and
+                we don’t charge anything for organising or
+                hosting our events.
+            </p>
+
+            <p>
+                The only costs are things like your own cinema
+                tickets or a share of the costs involved in
+                running certain social activities, such as
+                hiring a karaoke room.
+            </p>
+
+        </details>
+
+        <!-- FAQ 5 -->
+
+        <details>
+
+            <summary>Do I have to attend regularly?</summary>
+
+            <p>
+                Absolutely not! GFC is here for you to connect
+                with others and dip in and out as much as
+                you like.
+            </p>
+
+            <p>
+                We’re always delighted to see familiar faces
+                and encourage everyone to help our little
+                community grow, but there’s no commitment
+                or expectation. Come along whenever it suits you!
+            </p>
+
+        </details>
+
+        <!-- FAQ 6 -->
+
+        <details>
+
+            <summary>What is Glasgow Film Community all about?</summary>
+
+            <p>
+                We believe film has a wonderful ability to
+                bring people together.
+            </p>
+
+            <p>
+                Our aim is to make it easier for people to
+                connect, form meaningful friendships, discover
+                new perspectives and feel part of a wider
+                community through film.
+            </p>
+
+            <p>
+                We also want to encourage greater participation
+                in Glasgow’s cultural life and support the
+                wonderful independent filmmakers, cinemas and
+                creatives who make it possible.
+            </p>
+
+        </details>
+
+        <!-- FAQ 7 -->
+
+        <details>
+
+            <summary>
+                I’m a little nervous about meeting new people.
+                Can you help?
+            </summary>
+
+            <p>
+                Of course! We know that walking into a room
+                full of people you’ve never met can be a little
+                daunting, particularly when you’re coming
+                along on your own.
+            </p>
+
+            <p>
+                Feel free to message one of our community admins
+                beforehand. We can arrange to meet you when
+                you arrive, introduce you to a few friendly
+                faces and help you settle in.
+            </p>
+
+            <p>
+                There’s no pressure to be the loudest person
+                in the room, either!
+            </p>
+
+        </details>
+
+        <!-- FAQ 8 -->
+
+        <details>
+
+            <summary>Is Glasgow Film Community inclusive?</summary>
+
+            <p>
+                Absolutely. We want GFC to be a welcoming,
+                respectful and inclusive space for people of
+                all backgrounds, identities, cultures, abilities
+                and walks of life.
+            </p>
+
+            <p>
+                We believe that our differences make for more
+                interesting conversations and a richer community.
+                All we ask is that everyone treats one another
+                with kindness and respect.
+            </p>
+
+        </details>
+
+        <!-- FAQ 9 -->
+
+        <details>
+
+            <summary>What if I have accessibility requirements?</summary>
+
+            <p>
+                We want as many people as possible to be able
+                to take part in our community.
+            </p>
+
+            <p>
+                As our events take place across different
+                venues, accessibility arrangements can vary.
+                If you have any particular requirements or
+                concerns, please
+                <a href="contact.html">get in touch with us</a>
+                beforehand and we’ll do our best to help you
+                plan your visit.
+            </p>
+
+        </details>
+
+        <!-- FAQ 10 -->
+
+        <details>
+
+            <summary>
+                Do you support independent filmmakers and local creatives?
+            </summary>
+
+            <p>
+                Absolutely! Glasgow has a wonderfully talented
+                creative community, and we want to play our
+                part in supporting it.
+            </p>
+
+            <p>
+                Whether you’re an established filmmaker, a
+                student, an aspiring creative or someone making
+                their very first short film, we’d love to
+                hear from you.
+            </p>
+
+            <p>
+                We want to create opportunities for people
+                to share their work, find an audience, receive
+                constructive feedback and connect with
+                fellow creatives.
+            </p>
+
+        </details>
+
+        <!-- FAQ 11 -->
+
+        <details>
+
+            <summary>Can I suggest a film or an event?</summary>
+
+            <p>
+                Please do! Glasgow Film Community is shaped
+                by the people who make it.
+            </p>
+
+            <p>
+                Whether it’s a film you think deserves a little
+                more attention, an independent screening, a
+                discussion topic or a wonderfully ridiculous
+                idea for a social, we’d love to hear it.
+            </p>
+
+            <p>
+                If you’d like to suggest an event or organise
+                a cinema trip yourself, we’d encourage you to
+                come along to a few of our socials first.
+                It gives us all a chance to get to know one
+                another, put faces to names and feel comfortable
+                with each other before making plans together.
+            </p>
+
+        </details>
+
+        <!-- FAQ 12 -->
+
+        <details>
+
+            <summary>How can I contribute to the community?</summary>
+
+            <p>
+                There are lots of ways to get involved, from
+                suggesting films and helping organise activities
+                to welcoming newcomers and sharing your own
+                creative work.
+            </p>
+
+            <p>
+                Sometimes, simply saying hello to someone
+                attending their first event can make all
+                the difference.
+            </p>
+
+        </details>
+
+    </section>
+
+</div>
+
+<!-- CLOSING MESSAGE -->
+
+<section class="welcome">
+
+    <div class="container">
+
+        <h2>A little more than a film community.</h2>
+
+        <p>
+            We know that making friends as an adult isn’t
+            always easy. Moving to a new city, finding yourself
+            starting over or simply wanting to meet people
+            outside your usual circles can feel a little
+            overwhelming.
+        </p>
+
+        <p>
+            Sometimes, all you need is somewhere to go,
+            something to talk about and a few friendly faces.
+        </p>
+
+        <p>
+            We hope Glasgow Film Community can be that
+            place for you.
+        </p>
+
+        <div class="actions">
+
+            <a class="button light" href="events.html">
+                Find an event →
+            </a>
+
+            <a
+                class="button outline-light"
+                href="https://chat.whatsapp.com/BKV1quf8JxK3i4tdHghnkh"
+            >
+                Say hello on WhatsApp ↗
+            </a>
+
+        </div>
+
+    </div>
+
 </section>
+
 </main>
-<footer><div class="container foot"><div><strong>GLASGOW <i>Film</i> COMMUNITY</strong><p>Made for film lovers in Glasgow.</p></div><div class="footer-links"><a href="contact.html" data-link="instagram">Instagram</a><a href="contact.html" data-link="whatsapp">WhatsApp</a><a href="contact.html">Get in touch</a></div></div>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container foot">
+
+        <div>
+
+            <strong>
+                GLASGOW <i>Film</i> COMMUNITY
+            </strong>
+
+            <p>Made for film lovers in Glasgow.</p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <a href="community-guidelines.html">
+                Community Guidelines
+            </a>
+
+            <a href="https://chat.whatsapp.com/BKV1quf8JxK3i4tdHghnkh">
+                WhatsApp
+            </a>
+
+            <a href="https://www.instagram.com/glasgowfilmcommunity/">
+                Instagram
+            </a>
+
+            <a href="https://www.meetup.com/glasgow-film-community/">
+                Meetup
+            </a>
+
+            <a href="https://discord.gg/J5Z9UUFMFy">
+                Discord
+            </a>
+
+            <a href="contact.html">Get in touch</a>
+
+        </div>
+
+    </div>
+
 </footer>
+
 </body>
 </html>
