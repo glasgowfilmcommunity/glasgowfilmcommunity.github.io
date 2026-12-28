@@ -1,56 +1,278 @@
 <!doctype html>
 <html lang="en-GB">
+
 <head>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Glasgow Film Community: films, conversation and connection in Glasgow.">
+<meta name="description" content="Discover life at Glasgow Film Community through our cinema trips, social gatherings, photographs, shared experiences and film discussions.">
 <meta name="theme-color" content="#530808">
+
 <title>Community life | Glasgow Film Community</title>
+
 <link rel="icon" href="assets/logo.jpg">
-<link rel="stylesheet" href="styles.css">
-<script defer src="config.js"></script>
-<script defer src="script.js"></script>
+
+<link rel="stylesheet" href="styles.css?v=3">
+
+<script defer src="config.js?v=3"></script>
+<script defer src="script.js?v=3"></script>
+
 </head>
+
 <body>
+
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="nav-wrap"><a class="brand" href="index.html"><img src="assets/logo.jpg" alt="" width="64" height="64"><span>GLASGOW <i>Film</i><br>COMMUNITY</span></a><button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
-<nav id="navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="events.html">What’s on</a><a href="new-here.html">New here?</a><a href="admins.html">Meet the admins</a><a href="community.html" aria-current="page">Community life</a><a href="contact.html">Get in touch</a>
-</nav></div>
+
+<!-- HEADER AND NAVIGATION -->
+
+<header>
+
+    <div class="nav-wrap">
+
+        <a class="brand" href="index.html">
+
+            <img
+                src="assets/logo.jpg"
+                alt=""
+                width="64"
+                height="64"
+            >
+
+            <span>
+                GLASGOW <i>Film</i><br>
+                COMMUNITY
+            </span>
+
+        </a>
+
+        <button
+            class="menu"
+            type="button"
+            aria-expanded="false"
+            aria-controls="navigation"
+        >
+            Menu <span aria-hidden="true">☰</span>
+        </button>
+
+        <nav id="navigation" aria-label="Main navigation">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="events.html">
+                What’s on
+            </a>
+
+            <a href="new-here.html">
+                New here?
+            </a>
+
+            <a href="community.html" aria-current="page">
+                Community life
+            </a>
+
+            <a href="community-guidelines.html">
+                Community Guidelines
+            </a>
+
+            <a href="contact.html">
+                Get in touch
+            </a>
+
+        </nav>
+
+    </div>
+
 </header>
 
 <main id="main">
-<section class="page-intro"><div class="container"><h1>More than the movies.</h1><p>A space for the conversations, connections and memories that happen between screenings.</p></div>
-</section>
 
-<section class="section">
-  <div class="container">
-    <h2>Community photos</h2>
+<!-- PAGE INTRODUCTION -->
 
-    <p>Follow us on Instagram to see what
-    we've been up to.</p>
+<section class="page-intro">
 
-    <!-- SnapWidget -->
-    <div class="snapwidget-embed"
-         data-widget-id="329e590d-5b88-4b2f-8013-2438b7cf66e2"
-         style="aspect-ratio:972/533; padding-bottom:22px">
+    <div class="container">
+
+        <h1>More than the movies.</h1>
+
+        <p>
+            A space for the conversations, connections and
+            memories that happen between screenings.
+        </p>
+
     </div>
 
-    <script src="https://snapwidget.com/js/snapwidget-embed.js"></script>
-
-    <a class="text-link"
-       href="https://www.instagram.com/glasgowfilmcommunity/"
-       target="_blank"
-       rel="noopener noreferrer">
-       Follow us on Instagram
-    </a>
-  </div>
 </section>
 
-<section class="section alt"><div class="container split"><div><h2>What we’ve been watching</h2><p>Discover films we’ve enjoyed together.</p><div data-films></div></div><div><h2>In our own words</h2><div data-quotes></div></div></div>
+<!-- COMMUNITY PHOTOS -->
+
+<section class="section">
+
+    <div class="container">
+
+        <h2>Community photos</h2>
+
+        <p>
+            Follow us on Instagram to see what
+            we’ve been up to.
+        </p>
+
+        <!-- INSTAGRAM SNAPWIDGET -->
+
+        <div
+            class="snapwidget-embed"
+            data-widget-id="329e590d-5b88-4b2f-8013-2438b7cf66e2"
+            style="aspect-ratio:972/533; padding-bottom:22px"
+        >
+        </div>
+
+        <script
+            src="https://snapwidget.com/js/snapwidget-embed.js"
+            defer
+        ></script>
+
+        <!-- INSTAGRAM LINK -->
+
+        <div class="actions">
+
+            <a
+                class="button dark"
+                href="https://www.instagram.com/glasgowfilmcommunity/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Follow us on Instagram ↗
+            </a>
+
+        </div>
+
+    </div>
+
 </section>
+
+<!-- FILMS AND COMMUNITY EXPERIENCES -->
+
+<section class="section alt">
+
+    <div class="container split">
+
+        <div>
+
+            <h2>What we’ve been watching</h2>
+
+            <p>
+                Discover films we’ve enjoyed together.
+            </p>
+
+            <div data-films></div>
+
+        </div>
+
+        <div>
+
+            <h2>In our own words</h2>
+
+            <div data-quotes></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- JOIN THE COMMUNITY -->
+
+<section class="welcome">
+
+    <div class="container welcome-inner">
+
+        <div>
+
+            <h2>Be part of the story.</h2>
+
+        </div>
+
+        <p>
+            Fancy joining us for our next cinema trip,
+            film discussion or social? Come along, meet
+            some lovely people and make a few memories
+            of your own.
+        </p>
+
+        <a class="button light" href="events.html">
+            See what’s on →
+        </a>
+
+    </div>
+
+</section>
+
 </main>
-<footer><div class="container foot"><div><strong>GLASGOW <i>Film</i> COMMUNITY</strong><p>Made for film lovers in Glasgow.</p></div><div class="footer-links"><a href="contact.html" data-link="instagram">Instagram</a><a href="contact.html" data-link="whatsapp">WhatsApp</a><a href="contact.html">Get in touch</a></div></div>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container foot">
+
+        <div>
+
+            <strong>
+                GLASGOW <i>Film</i> COMMUNITY
+            </strong>
+
+            <p>Made for film lovers in Glasgow.</p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <a href="community-guidelines.html">
+                Community Guidelines
+            </a>
+
+            <a
+                href="https://chat.whatsapp.com/BKV1quf8JxK3i4tdHghnkh"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                WhatsApp
+            </a>
+
+            <a
+                href="https://www.instagram.com/glasgowfilmcommunity/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Instagram
+            </a>
+
+            <a
+                href="https://www.meetup.com/glasgow-film-community/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Meetup
+            </a>
+
+            <a
+                href="https://discord.gg/J5Z9UUFMFy"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Discord
+            </a>
+
+            <a href="contact.html">
+                Get in touch
+            </a>
+
+        </div>
+
+    </div>
+
 </footer>
+
 </body>
 </html>
