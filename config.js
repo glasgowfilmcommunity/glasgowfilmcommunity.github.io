@@ -1,6 +1,6 @@
 /* PUBLIC SETTINGS: Do not put passwords, private member data or API keys here. */
 window.GFC = {
-  whatsapp: "https://chat.whatsapp.com/CkOLK16ZCdL9AJ6GShqbUg", // Public invite link
+  whatsapp: "https://chat.whatsapp.com/BKV1quf8JxK3i4tdHghnkh", // Public invite link
   instagram: "https://www.instagram.com/glasgowfilmcommunity/", // Full public Instagram profile URL
   email: "glasgowfilmcommunity@gmail.com", // Public community email address
   calendarEmbed: "https://calendar.google.com/calendar/embed?src=glasgowfilmcommunity%40gmail.com&ctz=Europe%2FLondon", // Embed URL only
