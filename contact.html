@@ -1,37 +1,433 @@
 <!doctype html>
 <html lang="en-GB">
+
 <head>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Glasgow Film Community: films, conversation and connection in Glasgow.">
+<meta name="description" content="Get in touch with Glasgow Film Community. Join our community, discover upcoming events, share your creative work or explore opportunities to collaborate.">
 <meta name="theme-color" content="#530808">
+
 <title>Get in touch | Glasgow Film Community</title>
+
 <link rel="icon" href="assets/logo.jpg">
-<link rel="stylesheet" href="styles.css">
-<script defer src="config.js"></script>
-<script defer src="script.js"></script>
+
+<link rel="stylesheet" href="styles.css?v=3">
+
+<script defer src="config.js?v=3"></script>
+<script defer src="script.js?v=3"></script>
+
+<style>
+
+/* CONTACT CARDS */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.contact-grid article {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    transition: transform .2s, box-shadow .2s;
+}
+
+.contact-grid article:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px #5308080c;
+}
+
+.contact-grid article h2 {
+    font-size: 2rem;
+    margin-bottom: 14px;
+}
+
+.contact-grid article p {
+    margin-bottom: 24px;
+    color: var(--muted);
+}
+
+.contact-grid article .button {
+    margin-top: auto;
+}
+
+.contact-grid article a {
+    overflow-wrap: anywhere;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+
+    .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .contact-grid article {
+        padding: 24px;
+    }
+
+    .contact-grid article h2 {
+        font-size: 1.8rem;
+    }
+
+}
+
+</style>
+
 </head>
+
 <body>
+
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="nav-wrap"><a class="brand" href="index.html"><img src="assets/logo.jpg" alt="" width="64" height="64"><span>GLASGOW <i>Film</i><br>COMMUNITY</span></a><button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
-<nav id="navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="events.html">What’s on</a><a href="new-here.html">New here?</a><a href="admins.html">Meet the admins</a><a href="community.html">Community life</a><a href="contact.html" aria-current="page">Get in touch</a>
-</nav></div>
+
+<!-- HEADER AND NAVIGATION -->
+
+<header>
+
+    <div class="nav-wrap">
+
+        <a class="brand" href="index.html">
+
+            <img
+                src="assets/logo.jpg"
+                alt=""
+                width="64"
+                height="64"
+            >
+
+            <span>
+                GLASGOW <i>Film</i><br>
+                COMMUNITY
+            </span>
+
+        </a>
+
+        <button
+            class="menu"
+            type="button"
+            aria-expanded="false"
+            aria-controls="navigation"
+        >
+            Menu <span aria-hidden="true">☰</span>
+        </button>
+
+        <nav id="navigation" aria-label="Main navigation">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="events.html">
+                What’s on
+            </a>
+
+            <a href="new-here.html">
+                New here?
+            </a>
+
+            <a href="community.html">
+                Community life
+            </a>
+
+            <a href="community-guidelines.html">
+                Community Guidelines
+            </a>
+
+            <a href="contact.html" aria-current="page">
+                Get in touch
+            </a>
+
+        </nav>
+
+    </div>
+
 </header>
 
 <main id="main">
-<section class="page-intro"><div class="container"><h1>Let’s talk film.</h1><p>Join the conversation, follow our adventures and ask us about coming along.</p></div>
+
+<!-- PAGE INTRODUCTION -->
+
+<section class="page-intro">
+
+    <div class="container">
+
+        <h1>Let’s talk film.</h1>
+
+        <p>
+            Whether you’d like to join our community,
+            ask us a question, share an idea or simply
+            say hello, we’d love to hear from you.
+        </p>
+
+    </div>
+
 </section>
-<section class="section"><div class="container"><div class="contact-grid">
-<article><h2>WhatsApp</h2><p>Say hello, join the conversation and arrange meetups.</p><a class="button dark" data-contact="whatsapp">Join WhatsApp ↗</a><p class="note" data-status="whatsapp">Invite link coming soon.</p>
-</article>
-<article><h2>Instagram</h2><p>Follow community updates, photographs and film outings.</p><a class="button dark" data-contact="instagram">Follow us ↗</a><p class="note" data-status="instagram">Profile link coming soon.</p>
-</article>
-<article><h2>Email</h2><p>Get in touch with the admin team.</p><a class="button dark" data-contact="email">Send an email ↗</a><p class="note" data-status="email">Community email coming soon.</p>
-</article></div></div>
+
+<!-- CONTACT OPTIONS -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="contact-grid">
+
+            <!-- WHATSAPP -->
+
+            <article>
+
+                <h2>WhatsApp</h2>
+
+                <p>
+                    The heart of our community. Join the
+                    conversation, meet fellow film lovers,
+                    arrange cinema trips and keep up to
+                    date with everything we’re planning.
+                </p>
+
+                <a
+                    class="button dark"
+                    href="https://chat.whatsapp.com/BKV1quf8JxK3i4tdHghnkh"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Join our WhatsApp ↗
+                </a>
+
+            </article>
+
+            <!-- INSTAGRAM -->
+
+            <article>
+
+                <h2>Instagram</h2>
+
+                <p>
+                    Follow our adventures around Glasgow,
+                    discover upcoming events and have a
+                    little look at what our community
+                    has been getting up to.
+                </p>
+
+                <a
+                    class="button dark"
+                    href="https://www.instagram.com/glasgowfilmcommunity/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Follow us on Instagram ↗
+                </a>
+
+            </article>
+
+            <!-- MEETUP -->
+
+            <article>
+
+                <h2>Meetup</h2>
+
+                <p>
+                    Browse our upcoming cinema trips,
+                    film discussions and social gatherings.
+                    Find something that takes your fancy
+                    and let us know you’re coming along.
+                </p>
+
+                <a
+                    class="button dark"
+                    href="https://www.meetup.com/glasgow-film-community/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Find us on Meetup ↗
+                </a>
+
+            </article>
+
+            <!-- DISCORD -->
+
+            <article>
+
+                <h2>Discord</h2>
+
+                <p>
+                    A space for conversation beyond our
+                    in-person events. Share recommendations,
+                    discuss your latest watches and connect
+                    with fellow film enthusiasts.
+                </p>
+
+                <a
+                    class="button dark"
+                    href="https://discord.gg/J5Z9UUFMFy"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Join our Discord ↗
+                </a>
+
+            </article>
+
+            <!-- EMAIL -->
+
+            <article>
+
+                <h2>Email</h2>
+
+                <p>
+                    Have a question, suggestion or something
+                    you’d prefer to discuss privately?
+                    Get in touch directly with our
+                    community admin team.
+                </p>
+
+                <a
+                    class="button dark"
+                    href="mailto:glasgowfilmcommunity@gmail.com"
+                >
+                    Send us an email ↗
+                </a>
+
+            </article>
+
+            <!-- COLLABORATIONS -->
+
+            <article>
+
+                <h2>Work with us</h2>
+
+                <p>
+                    Are you a filmmaker, creative, cinema,
+                    festival or community organisation?
+                    We’d love to explore opportunities to
+                    collaborate and support Glasgow’s
+                    independent film community.
+                </p>
+
+                <a
+                    class="button dark"
+                    href="mailto:glasgowfilmcommunity@gmail.com?subject=Collaboration%20Enquiry"
+                >
+                    Let’s collaborate ↗
+                </a>
+
+            </article>
+
+        </div>
+
+    </div>
+
 </section>
+
+<!-- FIRST TIME VISITORS -->
+
+<section class="welcome">
+
+    <div class="container welcome-inner">
+
+        <div>
+
+            <h2>Thinking of joining us?</h2>
+
+        </div>
+
+        <p>
+            We know that taking that first step can be
+            a little daunting. Have a look at what to
+            expect, how to get involved and some of the
+            questions we’re frequently asked.
+        </p>
+
+        <a class="button light" href="new-here.html">
+            New here? →
+        </a>
+
+    </div>
+
+</section>
+
 </main>
-<footer><div class="container foot"><div><strong>GLASGOW <i>Film</i> COMMUNITY</strong><p>Made for film lovers in Glasgow.</p></div><div class="footer-links"><a href="contact.html" data-link="instagram">Instagram</a><a href="contact.html" data-link="whatsapp">WhatsApp</a><a href="contact.html">Get in touch</a></div></div>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container foot">
+
+        <div>
+
+            <strong>
+                GLASGOW <i>Film</i> COMMUNITY
+            </strong>
+
+            <p>Made for film lovers in Glasgow.</p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <a href="community-guidelines.html">
+                Community Guidelines
+            </a>
+
+            <a
+                href="https://chat.whatsapp.com/BKV1quf8JxK3i4tdHghnkh"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                WhatsApp
+            </a>
+
+            <a
+                href="https://www.instagram.com/glasgowfilmcommunity/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Instagram
+            </a>
+
+            <a
+                href="https://www.meetup.com/glasgow-film-community/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Meetup
+            </a>
+
+            <a
+                href="https://discord.gg/J5Z9UUFMFy"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Discord
+            </a>
+
+            <a href="contact.html">
+                Get in touch
+            </a>
+
+        </div>
+
+    </div>
+
 </footer>
+
 </body>
 </html>
